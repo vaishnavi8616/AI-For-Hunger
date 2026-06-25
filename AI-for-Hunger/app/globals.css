@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Your custom light-mode styles below */
+body {
+  background-color: #ffffff;
+  color: #09090b;
+  font-feature-settings: "pkna" 1, "palt" 1;
+}
+
+* {
+  scroll-behavior: smooth;
+}
